@@ -1,0 +1,16 @@
+theme = 12-bit Rainbow
+
+font-family = ""
+font-family = "FiraMono Nerd Font"
+
+font-size = 24
+font-feature = -calt
+window-inherit-font-size = false
+
+window-save-state = never
+
+cursor-style-blink = false
+mouse-hide-while-typing = true
+
+macos-titlebar-style = native
+macos-non-native-fullscreen = true

@@ -1,0 +1,17 @@
+# add this line to .zshrc file
+# `eval "$(starship init zsh)"`
+
+command_timeout = 10000
+
+[vlang]
+# This prevents Starship from triggering Vlang logic just because of .v files
+detect_extensions = ["!v"]
+
+[custom.verilog]
+description = "Show Verilog icon when .v files are present"
+# This looks for .v (Verilog) or .sv (SystemVerilog) files
+detect_extensions = ["v", "sv"]
+# Choose an icon you like (requires a Nerd Font)
+symbol = "󰍛 " 
+style = "bold yellow"
+format = "via [$symbol]($style)"
