@@ -8,7 +8,7 @@ vim.g.loaded_netrwFileHandlers = 1
 
 vim.wo.fillchars = 'eob: '
 
-vim.opt.termguicolors = true
+vim.opt.termguicolors = false
 vim.opt.encoding = "UTF-8"
 vim.opt.signcolumn = "yes"
 vim.opt.mouse = ""
@@ -68,13 +68,13 @@ end)
 -- plugins
 
 vim.pack.add({
+	{ src = "https://github.com/bluz71/vim-moonfly-colors", name = "moonfly" },
 	{ src = "https://github.com/neovim/nvim-lspconfig" },
 	{ src = "https://github.com/nvim-lualine/lualine.nvim" },
 	{
 		src = "https://github.com/Saghen/blink.cmp",
 		version = vim.version.range("1.*")
 	},
-	{ src = "https://github.com/bluz71/vim-moonfly-colors" },
 	{ src = "https://github.com/nvim-tree/nvim-web-devicons" },
 	{ src = "https://github.com/nvim-tree/nvim-tree.lua" },
 	{ src = "https://github.com/nvim-treesitter/nvim-treesitter" },
@@ -86,7 +86,7 @@ vim.pack.add({
 	-- { src = "https://github.com/christoomey/vim-tmux-navigator" }
 })
 
--- color
+-- colorscheme
 vim.cmd("colorscheme moonfly")
 
 -- auto completion
