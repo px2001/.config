@@ -114,7 +114,7 @@ vim.keymap.set('n', "<leader>ff", ":Pick files<cr>")
 
 require("nvim-web-devicons").setup()
 
-require("nvim-treesitter.configs").setup({
+require("nvim-treesitter").setup({
 	auto_install = true, -- Automatically installs missing parsers
 	sync_install = { false },
 	highlight = { enable = true },
